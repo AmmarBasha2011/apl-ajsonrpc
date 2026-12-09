@@ -3,7 +3,7 @@
  "package": "ajsonrpc",
  "version": "1.0.0",
  "title": "مكتبة ajsonrpc للغة APL",
- "description": "مكتبة ajsonrpc للغة APL. كلمات عربية للغة APL تلف حزمة ajsonrpc.",
+ "description": "بروتوكول JSON-RPC 2.0 غير المتزامن بأسماء عربية: خادم وواجهات خلفية لـ Tornado وSanic وQuart.",
  "entry": "ajsonrpc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
